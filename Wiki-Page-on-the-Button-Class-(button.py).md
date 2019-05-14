@@ -4,8 +4,6 @@
     This class is for adding buttons to the menu.
     Each button will have a font, color, location, size, and text.
 ---------------------------------------------------------------
-
---------------------------------------------------
     Initialize each Button object with:
         - an assigned font
 	- an assigned color
